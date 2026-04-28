@@ -1,0 +1,4 @@
+"Karapet Hovhannisyan,098765432,karapet@example.com,2004-03-15,Friend from university
+Anna Petrosyan,091223344,anna@example.com,2003-07-22,Works in IT
+Karen Sargsyan,094556677,karen@example.com,2002-05-10,School friend
+Karine Harutyunyan,099111222,karine@example.com,2001-08-30,Neighbor"
